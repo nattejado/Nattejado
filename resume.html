@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Resume — Natalia Tejado</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--blue:#0a1628;--blue-light:#1a3355;--green:#3d9e7a;--green-light:#5bbfa0;--white:#f5f7f2;--white-muted:#dde6e0}
+    html{scroll-behavior:smooth}
+    body{font-family:'DM Sans',sans-serif;background:var(--white);color:var(--blue);min-height:100vh}
+
+    nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.4rem 2.5rem;background:rgba(245,247,242,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--white-muted)}
+    .nav-logo{font-family:'Outfit',sans-serif;font-size:1.1rem;font-weight:300;color:var(--blue);letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+    .nav-back{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--green);text-decoration:none;display:flex;align-items:center;gap:.4rem;transition:opacity .2s}
+    .nav-back:hover{opacity:.7}
+
+    .page{max-width:780px;margin:0 auto;padding:8rem 2.5rem 6rem}
+
+    .page-header{margin-bottom:4rem}
+    .page-header h1{font-family:'Outfit',sans-serif;font-size:clamp(2rem,5vw,3.2rem);font-weight:200;color:var(--blue);margin-bottom:.5rem}
+    .page-header p{font-size:.95rem;color:#6b8280;font-weight:300;margin-bottom:1.8rem}
+    .header-actions{display:flex;gap:1rem;flex-wrap:wrap}
+    .btn-dl{display:inline-flex;align-items:center;gap:.5rem;font-family:'Outfit',sans-serif;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--white);background:var(--green);padding:.7rem 1.4rem;border-radius:100px;text-decoration:none;transition:opacity .2s}
+    .btn-dl:hover{opacity:.85}
+    .btn-li{display:inline-flex;align-items:center;gap:.5rem;font-family:'Outfit',sans-serif;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--green);border:1px solid rgba(61,158,122,.4);padding:.7rem 1.4rem;border-radius:100px;text-decoration:none;transition:all .2s}
+    .btn-li:hover{background:var(--green);color:var(--white)}
+
+    .block{margin-bottom:3.5rem}
+    .block-title{font-family:'Outfit',sans-serif;font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;color:var(--green);margin-bottom:1.8rem;display:flex;align-items:center;gap:1rem}
+    .block-title::after{content:'';flex:1;height:1px;background:var(--white-muted)}
+
+    .timeline{position:relative;padding-left:1.4rem}
+    .timeline::before{content:'';position:absolute;left:0;top:8px;bottom:0;width:1px;background:var(--white-muted)}
+    .tl-item{position:relative;margin-bottom:2.2rem}
+    .tl-item::before{content:'';position:absolute;left:-1.4rem;top:8px;width:7px;height:7px;border-radius:50%;background:var(--green);transform:translateX(-3px)}
+    .tl-top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;margin-bottom:.25rem}
+    .tl-org{font-family:'Outfit',sans-serif;font-size:1.05rem;font-weight:400;color:var(--blue)}
+    .tl-date{font-size:.75rem;color:#8fa3a0;font-weight:300;white-space:nowrap}
+    .tl-role{font-size:.82rem;font-weight:400;color:var(--green);margin-bottom:.5rem;letter-spacing:.01em}
+    .tl-desc{font-size:.9rem;font-weight:300;color:#3a5250;line-height:1.7}
+    .tl-desc li{margin-left:1rem;margin-bottom:.25rem}
+
+    .skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem}
+    .skill-group h4{font-family:'Outfit',sans-serif;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--green);margin-bottom:.8rem}
+    .tags{display:flex;flex-wrap:wrap;gap:.4rem}
+    .tag{font-size:.8rem;font-weight:300;color:var(--blue);background:rgba(61,158,122,.07);border:1px solid rgba(61,158,122,.18);padding:.3rem .75rem;border-radius:100px}
+
+    @media(max-width:600px){.page{padding:7rem 1.5rem 4rem}nav{padding:1rem 1.5rem}.tl-top{flex-direction:column;gap:.15rem}}
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="nav-logo">NT</a>
+    <a href="index.html" class="nav-back">← Back</a>
+  </nav>
+
+  <div class="page">
+
+    <div class="page-header">
+      <h1>Natalia Tejado</h1>
+      <p>Energy &amp; AI Infrastructure · Engineering in Sustainable Development · Mexico City</p>
+      <div class="header-actions">
+        <a href="portfolio/Resume_Natalia_Tejado_2026.pdf" download class="btn-dl">↓ Download PDF</a>
+        <a href="https://linkedin.com/in/nattejado/" target="_blank" class="btn-li">LinkedIn ↗</a>
+      </div>
+    </div>
+
+    <!-- EXPERIENCE -->
+    <div class="block">
+      <p class="block-title">Experience</p>
+      <div class="timeline">
+
+        <div class="tl-item">
+          <div class="tl-top"><span class="tl-org">Orka Ventures</span><span class="tl-date">Nov 2024 – Present</span></div>
+          <div class="tl-role">Founding Operations Manager · Mexico City</div>
+          <div class="tl-desc">Deployed 500 kWp solar and 1 MWh battery storage across six industrial clients, generating over $1.5M in project revenue within the first year. Installed AI-powered peak-shaving and energy arbitrage dispatch models reducing client electricity costs by up to 60% and shortening payback periods by 2 years. Directed interconnection applications with CFE and managed net metering agreements across industrial sites.</div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-top"><span class="tl-org">Enel Energy</span><span class="tl-date">May 2023 – Jan 2024</span></div>
+          <div class="tl-role">Risk Management Intern · Mexico City</div>
+          <div class="tl-desc">Monitored PPA cash flows, counterparty exposure, and credit risk across North American renewable portfolios. Synthesized risk exposure across 100+ active contracts using SAP GRC and Moody's data, translating financial analysis into executive-level reporting and mitigation planning.</div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-top"><span class="tl-org">Prolade SA de CV</span><span class="tl-date">Aug 2021 – Jan 2023</span></div>
+          <div class="tl-role">Junior Project Analyst · Mexico City</div>
+          <div class="tl-desc">Modeled methane-to-electricity generation (1.4 MWh) from wastewater treatment to support on-site industrial loads. Implemented pyrolysis equipment for biochar production securing $1M in projected annual carbon credit revenue.</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- RESEARCH -->
+    <div class="block">
+      <p class="block-title">Research</p>
+      <div class="timeline">
+
+        <div class="tl-item">
+          <div class="tl-top"><span class="tl-org">Nissan Mexico</span><span class="tl-date">Present</span></div>
+          <div class="tl-role">Urban Mining Strategy</div>
+          <div class="tl-desc">Designing a strategy to recover and refurbish critical materials from end-of-life NP300 fleet vehicles, reducing waste and identifying new circular revenue opportunities.</div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-top"><span class="tl-org">HTL Biochar Plant — Gobierno CDMX</span><span class="tl-date">Apr 2025</span></div>
+          <div class="tl-role">Municipal Energy Policy Research</div>
+          <div class="tl-desc">Led technical analysis quantifying 6 MWh/day in biogas generation potential and 7,000 tCO₂e avoided annually to inform municipal energy policy decisions.</div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-top"><span class="tl-org">Siemens Energy</span><span class="tl-date">May 2024</span></div>
+          <div class="tl-role">22 MW Cogeneration Investment Analysis</div>
+          <div class="tl-desc">Evaluated a 22 MW cogeneration investment analyzing SGT-400 turbine efficiency and CAPEX scenarios to deliver a go/no-go recommendation with supporting financial model.</div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-top"><span class="tl-org">South Pole Consulting</span><span class="tl-date">Jun 2024</span></div>
+          <div class="tl-role">Decarbonization Roadmap</div>
+          <div class="tl-desc">Diagnosed energy inefficiencies (~235 MWh/year) at a paper manufacturing facility, identifying six reduction levers with 20–30% mitigation potential.</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="block">
+      <p class="block-title">Education</p>
+      <div class="timeline">
+
+        <div class="tl-item">
+          <div class="tl-top"><span class="tl-org">Tecnológico de Monterrey</span><span class="tl-date">Expected Jun 2026</span></div>
+          <div class="tl-role">B.Eng. Engineering in Sustainable Development · GPA 3.7</div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-top"><span class="tl-org">University of California, Berkeley</span><span class="tl-date">Dec 2025</span></div>
+          <div class="tl-role">Startup Semester · Sutardja Center for Entrepreneurship · GPA 3.9</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="block">
+      <p class="block-title">Skills</p>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h4>Technical</h4>
+          <div class="tags">
+            <span class="tag">Financial Modelling</span>
+            <span class="tag">Modbus TCP</span>
+            <span class="tag">Heliscope</span>
+            <span class="tag">SimaPro</span>
+            <span class="tag">SAP GRC</span>
+            <span class="tag">Matlab</span>
+            <span class="tag">Vercel</span>
+            <span class="tag">Cursor</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Business</h4>
+          <div class="tags">
+            <span class="tag">Strategic Planning</span>
+            <span class="tag">Business Development</span>
+            <span class="tag">Sales &amp; Outreach</span>
+            <span class="tag">Leadership</span>
+            <span class="tag">Project Management</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Languages</h4>
+          <div class="tags">
+            <span class="tag">English — Native</span>
+            <span class="tag">Spanish — Native</span>
+            <span class="tag">Italian — Proficient</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Certificates</h4>
+          <div class="tags">
+            <span class="tag">Nuclear Energy Fundamentals · ITESM</span>
+            <span class="tag">Oil &amp; Gas Markets · Duke University</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
